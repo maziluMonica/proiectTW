@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+node_modules/
+.env
+database.sqlite
+database.sqlite-shm
+database.sqlite-wal
