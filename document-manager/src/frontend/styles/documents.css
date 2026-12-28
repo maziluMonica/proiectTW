@@ -175,6 +175,70 @@
   font-size: 13px;
 }
 
+.folders-card {
+  padding-bottom: 12px;
+}
+
+.folder-create-form {
+  display: flex;
+  gap: 12px;
+  padding: 18px 22px;
+}
+
+.folder-create-form input,
+.folder-create-form button,
+.folder-row button {
+  min-height: 36px;
+  border: 1px solid #CBD5E1;
+  border-radius: 7px;
+  padding: 0 12px;
+  background: white;
+  color: #134E4A;
+}
+
+.folder-create-form input {
+  flex: 1;
+  min-width: 0;
+}
+
+.folder-create-form button,
+.folder-row button {
+  cursor: pointer;
+}
+
+.folder-create-form button:hover,
+.folder-row button:hover {
+  border-color: #0D9488;
+  color: #0D9488;
+}
+
+.folder-list {
+  padding: 0 22px;
+}
+
+.folder-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid #F1F5F9;
+  color: #475569;
+  font-size: 13px;
+}
+
+.folder-row > div {
+  display: flex;
+  gap: 8px;
+}
+
+.folder-message,
+.folder-empty {
+  margin: 0 22px 12px;
+  color: #475569;
+  font-size: 13px;
+}
+
 @media (max-width: 600px) {
   .documents-heading {
     align-items: flex-start;
@@ -188,5 +252,11 @@
 
   .documents-toolbar select {
     width: 100%;
+  }
+
+  .folder-create-form,
+  .folder-row {
+    align-items: stretch;
+    flex-direction: column;
   }
 }

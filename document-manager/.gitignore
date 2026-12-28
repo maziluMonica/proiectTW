@@ -29,3 +29,7 @@ node_modules/
 database.sqlite
 database.sqlite-shm
 database.sqlite-wal
+
+# Fișiere încărcate de utilizatori
+backend/src/uploads/*
+!backend/src/uploads/.gitkeep
